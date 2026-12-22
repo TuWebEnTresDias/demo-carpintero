@@ -74,3 +74,28 @@
 .contact form :is(select,.btn):focus-visible{outline:2px solid #a5611a;outline-offset:3px}
 .contact form #feedback{color:#634f3b;background:#f0e5cf;padding:8px 12px;border-radius:6px;font-size:.79rem;margin-top:1px}
 }
+
+/* Apertura inmersiva: la veta de la madera es parte de la identidad. */
+.hero{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:1fr;min-height:calc(100svh - 68px);padding:clamp(54px,9vw,130px) clamp(22px,8vw,124px);color:#fff8eb;background:#2a1b12}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#1c120bf2 0%,#21160bd1 31%,#1e140b68 62%,#23170c22 100%)}
+.hero>div{position:relative;width:min(100%,690px)}
+.hero h1{font-size:clamp(4rem,8.6vw,8.2rem)}
+.hero h1 em{color:#efbd83}.hero .eyebrow{color:#efc48c}
+.hero p:not(.eyebrow){color:#f5e8d8;max-width:43ch}
+.hero .quiet{color:#fff8eb}
+.hero figure{position:absolute;inset:0;z-index:-2}
+.hero figure img{width:100%;height:100%;border-radius:0;object-position:center 53%}
+.hero figcaption{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.hero .hero-wa{display:inline-flex;gap:.65rem;align-items:center;background:#edbd85;color:#28180d;min-height:52px}
+.hero .hero-wa:hover{background:#f7d6ac}
+#hero-feedback:empty{display:none}
+#hero-feedback:not(:empty){margin-top:12px;font-size:.88rem}
+.veta-footer{display:block;background:#211810;padding:0 clamp(22px,7vw,120px);color:#f8eddd}
+.footer-grid{display:grid;grid-template-columns:1.25fr .85fr 1fr;gap:clamp(22px,5vw,80px);padding:clamp(44px,6vw,84px) 0;max-width:1320px;margin:auto}
+.veta-footer .footer-grid>nav,.veta-footer .footer-grid>div{display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+.veta-footer h2{font-size:1.35rem;letter-spacing:0;margin:0 0 5px;color:#f5dfbe}
+.footer-brand .logo{font-size:1.2rem}.footer-brand p,.footer-contact p{color:#dccab4;max-width:33ch}
+.veta-footer .footer-contact>a{margin-top:3px;font-weight:700;color:#efc48c}
+.veta-footer .footer-bottom{padding:17px 0 22px;border-top:1px solid #695039;display:flex;justify-content:space-between;gap:14px;max-width:1320px;margin:auto;color:#dccab4}
+@media(max-width:800px){.hero{min-height:calc(100svh - 67px);padding-block:52px}.hero::before{background:linear-gradient(90deg,#1c120be8,#21160bb0 62%,#21160b53),linear-gradient(0deg,#20140b8a,transparent 65%)}.hero figure img{object-position:48% 50%}.hero h1{font-size:clamp(3.45rem,10vw,6rem)}.hero p:not(.eyebrow){max-width:32ch}.hero .quiet{margin-left:0;display:block}.footer-grid{grid-template-columns:1fr 1fr;gap:25px}.footer-brand{grid-column:1/-1}.veta-footer .footer-bottom{flex-wrap:wrap}}
+@media(max-width:380px){.footer-grid{grid-template-columns:1fr}.footer-brand{grid-column:auto}}
